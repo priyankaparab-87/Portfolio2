@@ -33,6 +33,10 @@ The header is repeated in each page, so change a menu link in all of them.
 
 To update the resume, replace `public/assets/files/priyanka-parab-resume.pdf` and keep the name.
 
+## Search engines
+
+The site asks search engines not to list it. To undo that, delete `public/_headers` and the `robots` line near the top of each page.
+
 ## Fonts
 
 Hedvig Letters Serif, Figtree and Dela Gothic One, all under the SIL Open Font License.
