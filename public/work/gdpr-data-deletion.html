@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GDPR data deletion · Priyanka Parab</title>
+    <meta
+      name="description"
+      content="How I turned a risky manual script into a safe deletion process, as the product manager who also designed the workflows."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GDPR data deletion · Priyanka Parab" />
+    <meta
+      property="og:description"
+      content="How I turned a risky manual script into a safe deletion process, as the product manager who also designed the workflows."
+    />
+    <meta property="og:image" content="/assets/img/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#242321" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/hedvig-letters-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../css/site.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="../js/site.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="wrap">
+      <header class="top">
+        <a class="logo" href="../index.html" aria-label="Priyanka Parab, home"
+          ><svg class="pp" viewBox="14 16 211 158" width="45" height="34" fill="none" aria-hidden="true">
+            <g class="p1">
+              <g class="hop">
+                <path
+                  fill="#EFE5CF"
+                  stroke="#EFE5CF"
+                  stroke-width="10"
+                  stroke-linejoin="round"
+                  d="M20 22 L42 33 V48.6 A45 45 0 1 1 42 119.4 V168 H20 Z"
+                />
+                <g class="eye">
+                  <circle class="dot" cx="77" cy="84" r="13" fill="#242321" />
+                  <path
+                    class="smile"
+                    d="M60 91 Q77 65 94 91"
+                    stroke="#242321"
+                    stroke-width="9.5"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </g>
+            </g>
+            <g class="p2">
+              <g class="hop">
+                <path
+                  fill="#EFE5CF"
+                  stroke="#EFE5CF"
+                  stroke-width="10"
+                  stroke-linejoin="round"
+                  d="M124 22 L146 33 V48.6 A45 45 0 1 1 146 119.4 V168 H124 Z"
+                />
+                <g class="eye">
+                  <circle class="dot" cx="181" cy="84" r="13" fill="#242321" />
+                  <path
+                    class="smile"
+                    d="M164 91 Q181 65 198 91"
+                    stroke="#242321"
+                    stroke-width="9.5"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </g>
+            </g></svg
+          ><span class="logo-name serif" aria-hidden="true">Priyanka Parab</span></a
+        >
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="../index.html#work">All work</a>
+          <a href="../team.html">My team</a>
+          <a href="../index.html#about">Contact</a>
+          <a href="../assets/files/priyanka-parab-resume.pdf" target="_blank">Resume ↗</a>
+        </nav>
+      </header>
+      <main class="case" id="main">
+        <section class="case-hero" aria-labelledby="case-title">
+          <div class="case-hero-row">
+            <div class="stack">
+              <h1 id="case-title">
+                There was no product here, just a script. I made it one, with an owner, a second check and a way back.
+              </h1>
+              <p class="lead">
+                The project had no product manager, so I took the role. I set the goal, wrote the scope, got developers
+                and the business to agree, and planned the releases. I also designed every workflow myself.
+              </p>
+              <dl class="pairs">
+                <div>
+                  <dt class="label">My role</dt>
+                  <dd>Product manager, who also designed the workflows</dd>
+                </div>
+                <div>
+                  <dt class="label">Project</dt>
+                  <dd>GDPR data deletion, 2024</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="stamp-spot">
+              <span class="stamp" style="--turn: 4deg"
+                ><img
+                  src="../assets/img/stamp-owl-800.webp"
+                  srcset="../assets/img/stamp-owl-400.webp 400w, ../assets/img/stamp-owl-800.webp 800w"
+                  sizes="390px"
+                  width="800"
+                  height="620"
+                  alt="Stamp drawing: an owl with wide eyes in front of the moon"
+                /><span class="stamp-text"><span>Check</span><span>100%</span></span></span
+              ><svg class="postmark" width="190" height="96" viewBox="0 0 190 96" aria-hidden="true">
+                <g fill="none" stroke="currentColor" stroke-width="2.4">
+                  <circle cx="48" cy="48" r="42" />
+                  <circle cx="48" cy="48" r="30" />
+                  <path
+                    d="M92 24q12-9 24 0t24 0t24 0t24 0M94 40q12-9 24 0t24 0t24 0t22 0M94 56q12-9 24 0t24 0t24 0t22 0M92 72q12-9 24 0t24 0t24 0t24 0"
+                  />
+                </g>
+                <text x="48" y="54" text-anchor="middle" font-size="15" fill="currentColor">PP</text>
+              </svg>
+            </div>
+          </div>
+          <ul class="columns stats">
+            <li>
+              <span class="serif">0 → 100%</span><span class="soft">of deletions checked by a second person</span>
+            </li>
+            <li><span class="serif">Undo</span><span class="soft">any deletion during the waiting period</span></li>
+            <li><span class="serif">Support → business</span><span class="soft">new owner of the process</span></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="brief-title">
+          <div class="paper sheet">
+            <h2 id="brief-title">The brief I wrote</h2>
+            <div class="brief">
+              <div>
+                <h3>The problem</h3>
+                <p>
+                  Every two weeks, business units sent “forget me” requests to support as a spreadsheet on Slack. A
+                  developer ran a script over the emails. Nobody checked the list first, nobody could tell where a
+                  request stood, and a deleted customer is gone for good.
+                </p>
+              </div>
+              <div>
+                <h3>The goal</h3>
+                <p>
+                  Delete the right data, and only the right data. Accuracy came before speed, because winning one
+                  customer back costs far more than a few days’ wait.
+                </p>
+              </div>
+              <div>
+                <h3>In scope</h3>
+                <p>
+                  One place for every request, a named owner in each business, a second check before anything is erased,
+                  a waiting period with undo, and progress you can follow team by team.
+                </p>
+              </div>
+              <div>
+                <h3>Out of scope, for now</h3>
+                <p>
+                  Fully automatic identity checks and fraud rules. We planned them for a later release so the first one
+                  could ship sooner.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="users-title">
+          <div class="section-intro">
+            <h2 id="users-title">Who it is for</h2>
+            <p class="lead">
+              I ran sessions with the business units and with support before deciding anything. Each group needed
+              something different.
+            </p>
+          </div>
+          <div class="columns">
+            <div>
+              <h3>Privacy officer</h3>
+              <p class="soft">A new role. Before, no one owned these requests.</p>
+              <p>One list of every request in their business, and the final say before anything is erased.</p>
+            </div>
+            <div>
+              <h3>Support</h3>
+              <p class="soft">Ran the script and chased the business on Slack.</p>
+              <p>To stop owning a legal process, and get back to order and access issues.</p>
+            </div>
+            <div>
+              <h3>Developers</h3>
+              <p class="soft">Preferred the script because it was fast.</p>
+              <p>Clear rules for what can be erased, so they stop cleaning up mistakes later.</p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="flow-title">
+          <div class="section-intro">
+            <h2 id="flow-title">The workflows I designed</h2>
+            <p class="lead">
+              Every request now moves through four steps. Each one fixes a gap we found in the sessions.
+            </p>
+          </div>
+          <div class="paper sheet">
+            <div class="loop">
+              <a
+                class="shot"
+                href="https://priyanka-personal-portfolio.pages.dev/screens/privacy.html#requests"
+                target="_blank"
+                rel="noopener"
+                aria-label="Try the working prototype"
+                ><video
+                  src="../assets/video/gdpr.mp4"
+                  poster="../assets/video/gdpr.webp"
+                  width="1280"
+                  height="800"
+                  aria-label="Replay: a privacy officer checks a flagged request, cancels it during the hold, then follows an erasure team by team"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                ></video></a
+              ><button class="loop-btn" type="button" hidden>Pause</button>
+            </div>
+            <ol class="flow">
+              <li>
+                <h3><span class="ring blue">1</span>Own</h3>
+                <p class="strong">One list of requests</p>
+                <p class="soft">Each business has a privacy officer who sees every request and where it stands.</p>
+              </li>
+              <li>
+                <h3><span class="ring red">2</span>Check</h3>
+                <p class="strong">Before anything is erased</p>
+                <p class="soft">A second person approves every deletion. Open orders or signs of fraud pause it.</p>
+              </li>
+              <li>
+                <h3><span class="ring green">3</span>Hold</h3>
+                <p class="strong">A way back</p>
+                <p class="soft">Each business sets a waiting period. Any deletion can be undone until it ends.</p>
+              </li>
+              <li>
+                <h3><span class="ring ink">4</span>Track</h3>
+                <p class="strong">Team by team</p>
+                <p class="soft">
+                  Progress shows for each of the 5 internal teams, in plain names. Every closure records who closed it.
+                </p>
+              </li>
+            </ol>
+            <a
+              class="link"
+              href="https://priyanka-personal-portfolio.pages.dev/screens/privacy.html#requests"
+              target="_blank"
+              rel="noopener"
+              >Try the working prototype ↗</a
+            >
+          </div>
+        </section>
+
+        <section aria-labelledby="dec-title">
+          <div class="section-intro">
+            <h2 id="dec-title">Product calls I made</h2>
+            <p class="lead">Four trade-offs, including one I would make differently.</p>
+          </div>
+          <div>
+            <article class="row">
+              <div class="row-title">
+                <span class="ring">1</span>
+                <h3>Talk to both sides before writing the scope</h3>
+              </div>
+              <div class="row-body">
+                <dl class="pairs">
+                  <div>
+                    <dt class="label">Option I turned down</dt>
+                    <dd>Design a better way to upload the spreadsheet.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Why</dt>
+                    <dd>Requests passed between the business units and support, so I needed to hear from both.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Who pushed back</dt>
+                    <dd>
+                      Developers. It meant building a UI, adding a second check to their script, and telling the
+                      business when a deletion had worked.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt class="label">Result</dt>
+                    <dd>
+                      Support told us they ran the scripts with no checks of their own. That one finding shaped the
+                      whole project.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="row">
+              <div class="row-title">
+                <span class="ring">2</span>
+                <h3>Make the business the owner, not support</h3>
+              </div>
+              <div class="row-body">
+                <dl class="pairs">
+                  <div>
+                    <dt class="label">Option I turned down</dt>
+                    <dd>Keep support as the owner of every request.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Why</dt>
+                    <dd>
+                      Someone had to be accountable for every erasure, and the business units know their own customers.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt class="label">Who pushed back</dt>
+                    <dd>No one. Everyone agreed it was a good idea.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Result</dt>
+                    <dd>
+                      Each business appoints a privacy officer, a new role in the same platform that sees only GDPR
+                      requests, customers (view only) and a record of closures.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="row">
+              <div class="row-title">
+                <span class="ring">3</span>
+                <h3>Keep the scope when developers pushed back</h3>
+              </div>
+              <div class="row-body">
+                <dl class="pairs">
+                  <div>
+                    <dt class="label">Option I turned down</dt>
+                    <dd>Keep the script, as our developers preferred.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Why</dt>
+                    <dd>
+                      The script checked nothing: not stale or mistaken requests, cancellations or open orders. Its
+                      speed was creating a mess downstream.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt class="label">Who pushed back</dt>
+                    <dd>Our own developers, who preferred the script to a new tool.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Result</dt>
+                    <dd>Erasure went from manual to mostly automatic. Support now handles only stuck requests.</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="paper row">
+              <div class="row-title">
+                <div class="missed"><span class="ring red">4</span><b>Didn’t work</b></div>
+                <h3>Ship the first release with manual steps</h3>
+              </div>
+              <div class="row-body">
+                <dl class="pairs">
+                  <div>
+                    <dt class="label">Option I turned down</dt>
+                    <dd>Wait until every step was automated.</dd>
+                  </div>
+                  <div>
+                    <dt class="label">Result</dt>
+                    <dd>
+                      Officers still checked identity and moved each request along by hand, and cancelling meant asking
+                      support on Slack. The next release fixes this.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="release-title">
+          <div class="section-intro"><h2 id="release-title">How it shipped, and what comes next</h2></div>
+          <ol class="columns releases">
+            <li>
+              <h3>Release 1</h3>
+              <p class="soft">
+                One list of requests, the privacy officer role, a second check and a hold. Some steps still manual.
+              </p>
+            </li>
+            <li>
+              <h3>Release 2</h3>
+              <p class="soft">
+                Requests move on their own, progress shows team by team, and every closure is recorded for audits.
+              </p>
+            </li>
+            <li class="planned">
+              <h3>Next</h3>
+              <p class="soft">
+                Customers confirm who they are when they ask, checks run on their own, and people step in only when
+                fraud is suspected.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="credit-title">
+          <h2 class="h-small" id="credit-title">Who did what</h2>
+          <dl class="credits">
+            <div>
+              <dt>Me, as product manager</dt>
+              <dd class="soft">
+                Set the goal and scope, ran discovery, ranked what to build, got developers and the business to agree,
+                and planned the releases.
+              </dd>
+            </div>
+            <div>
+              <dt>Me, as designer</dt>
+              <dd class="soft">
+                Designed the privacy officer role and all four workflows: own, check, hold and track.
+              </dd>
+            </div>
+            <div>
+              <dt>Partners</dt>
+              <dd class="soft">Business unit reps and their customer management teams</dd>
+            </div>
+            <div>
+              <dt>Support and engineering</dt>
+              <dd class="soft">Our support team and 2 developers</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="paper next" aria-labelledby="next-title">
+          <div class="stack">
+            <p class="soft">Next case study</p>
+            <h2 class="h-small" id="next-title">
+              I led the merger of 4 order tools into 1, cutting time per task by 48%.
+            </h2>
+            <div class="links">
+              <a class="link" href="../work/order-platform.html">Read the five decisions</a
+              ><a class="link" href="../index.html#work">Back to all work</a>
+            </div>
+          </div>
+          <a class="card-stamp" href="../work/order-platform.html" tabindex="-1" aria-hidden="true"
+            ><span class="stamp" style="--turn: -4deg"
+              ><img
+                src="../assets/img/stamp-octopus-800.webp"
+                srcset="../assets/img/stamp-octopus-400.webp 400w, ../assets/img/stamp-octopus-800.webp 800w"
+                sizes="250px"
+                width="800"
+                height="620"
+                alt=""
+                loading="lazy"
+              /><span class="stamp-text"><span>Merge</span><span>48%</span></span></span
+            ><svg class="postmark" width="190" height="96" viewBox="0 0 190 96" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.4">
+                <circle cx="48" cy="48" r="42" />
+                <circle cx="48" cy="48" r="30" />
+                <path
+                  d="M92 24q12-9 24 0t24 0t24 0t24 0M94 40q12-9 24 0t24 0t24 0t22 0M94 56q12-9 24 0t24 0t24 0t22 0M92 72q12-9 24 0t24 0t24 0t24 0"
+                />
+              </g>
+              <text x="48" y="54" text-anchor="middle" font-size="15" fill="currentColor">PP</text>
+            </svg></a
+          >
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
