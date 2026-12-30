@@ -145,8 +145,7 @@
               <div>
                 <h3>The problem</h3>
                 <p>
-                  Every two weeks, business units sent “forget me” requests to support as a spreadsheet on Slack. A
-                  developer ran a script over the emails. Nobody checked the list first, nobody could tell where a
+                  Every two weeks, business units sent “forget me” requests to support as a spreadsheet on Slack. The support team ran a customer deletion script over the emails. Nobody checked the list first, nobody could tell where a
                   request stood, and a deleted customer is gone for good.
                 </p>
               </div>
@@ -364,7 +363,7 @@
             </article>
             <article class="paper row">
               <div class="row-title">
-                <div class="missed"><span class="ring red">4</span><b>Didn’t work</b></div>
+                <div class="missed"><span class="ring red">4</span><b>Partly worked</b></div>
                 <h3>Ship the first release with manual steps</h3>
               </div>
               <div class="row-body">
@@ -374,9 +373,21 @@
                     <dd>Wait until every step was automated.</dd>
                   </div>
                   <div>
+                    <dt class="label">Why</dt>
+                    <dd>
+                      It handed a critical deletion workflow back to the business right away, so support only had to step in when something failed.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt class="label">Who pushed back</dt>
+                    <dd>
+                      Our own developers, who didn’t want to build a UI for something a script already did. I convinced them it was a one-time effort to put ownership with the right people.
+                    </dd>
+                  </div>
+                  <div>
                     <dt class="label">Result</dt>
                     <dd>
-                      Officers still checked identity and moved each request along by hand, and cancelling meant asking
+                      The business took it up heavily from day one. They could email customers once a deletion succeeded, and see where it stood across every department involved. But officers still checked identity and moved each request along by hand, and cancelling meant asking
                       support on Slack. The next release fixes this.
                     </dd>
                   </div>
@@ -445,7 +456,7 @@
               I led the merger of 4 order tools into 1, cutting time per task by 48%.
             </h2>
             <div class="links">
-              <a class="link" href="../work/order-platform.html">Read the five decisions</a
+              <a class="link" href="../work/order-platform.html">Read the four decisions</a
               ><a class="link" href="../index.html#work">Back to all work</a>
             </div>
           </div>
