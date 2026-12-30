@@ -13,9 +13,9 @@ Then open http://localhost:8000.
 
 ## Publish it
 
-Publish the `public` folder. On Cloudflare Pages, connect this repo, leave the build command empty and set the output directory to `public`.
+Publish the `public` folder. On Cloudflare Pages, this repo is connected as the project `priyanka-parab`: no build command, output directory `public`. Every push to `main` goes live at https://priyanka-parab.pages.dev.
 
-After the first publish, change `/assets/img/share.jpg` in the `og:image` line of each page to the full address, such as `https://your-site.com/assets/img/share.jpg`. LinkedIn and Slack need it to show the preview picture.
+If the address changes, update the `og:image` line of each page too. LinkedIn and Slack need the full address to show the preview picture.
 
 ## What is where
 
