@@ -46,6 +46,17 @@
   --sans: "Figtree", system-ui, sans-serif;
   --stamp: "Dela Gothic One", "Arial Black", sans-serif;
   --grain: url(../assets/img/grain.webp);
+
+  /* Headings: page title, section, card, small */
+  --h1: clamp(36px, 3.6vw, 46px);
+  --h2: 34px;
+  --h3: 27px;
+  --h4: 21px;
+
+  /* Space: between sections, between parts of one section, heading to content */
+  --gap-section: 120px;
+  --gap-part: 80px;
+  --gap-head: 32px;
 }
 
 /* ---------- Base ---------- */
@@ -452,17 +463,17 @@ section[id] {
 .home {
   display: flex;
   flex-direction: column;
-  gap: 92px;
+  gap: var(--gap-section);
   padding: 36px 0 32px;
 }
 .home > section {
   display: flex;
   flex-direction: column;
-  gap: 48px;
+  gap: 44px;
 }
 .home h2 {
-  font-size: 58px;
-  line-height: 1;
+  font-size: var(--h2);
+  line-height: 1.12;
 }
 .split {
   display: flex;
@@ -484,8 +495,8 @@ section[id] {
   gap: 32px;
 }
 .hero h1 {
-  font-size: clamp(40px, 4.55vw, 58px);
-  line-height: 1;
+  font-size: var(--h1);
+  line-height: 1.08;
 }
 .hero .lead {
   max-width: 560px;
@@ -557,12 +568,12 @@ section[id] {
 }
 
 .home > .results {
-  gap: 44px;
-  margin-top: -32px;
+  gap: var(--gap-head);
+  margin-top: 0;
 }
 .home .results h2 {
-  font-size: 31px;
-  line-height: 1.1;
+  font-size: var(--h2);
+  line-height: 1.12;
 }
 .results-list {
   display: grid;
@@ -572,14 +583,14 @@ section[id] {
 .result {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 24px;
 }
 .result .stack {
   gap: 10px;
 }
 .result h3 {
-  font-size: 27px;
-  line-height: 1.08;
+  font-size: var(--h4);
+  line-height: 1.2;
 }
 .result h3 a {
   color: inherit;
@@ -593,16 +604,16 @@ section[id] {
 }
 
 .home > .work {
-  gap: 96px;
+  gap: var(--gap-part);
 }
 .work > h2 {
-  margin-bottom: -24px;
+  margin-bottom: 0;
 }
 .card {
   display: flex;
   flex-direction: column;
-  gap: 36px;
-  padding: 48px;
+  gap: 32px;
+  padding: 44px 48px 48px;
 }
 .card-head {
   display: flex;
@@ -613,8 +624,8 @@ section[id] {
   flex: 1;
 }
 .card-head h3 {
-  font-size: 38px;
-  line-height: 1.06;
+  font-size: var(--h3);
+  line-height: 1.16;
 }
 .card-head p {
   max-width: 600px;
@@ -624,7 +635,7 @@ section[id] {
   position: relative;
   display: block;
   flex: 0 0 250px;
-  margin-top: -84px;
+  margin-top: -76px;
 }
 .card-stamp .postmark {
   left: -96px;
@@ -672,7 +683,7 @@ section[id] {
   gap: 2px;
 }
 .figures dd {
-  font-size: 40px;
+  font-size: 30px;
   line-height: 1;
 }
 .folds {
@@ -685,8 +696,8 @@ section[id] {
   gap: 36px;
 }
 .fold h3 {
-  font-size: 29px;
-  line-height: 1.1;
+  font-size: var(--h4);
+  line-height: 1.2;
 }
 .fold-body {
   display: flex;
@@ -699,7 +710,7 @@ section[id] {
   border-top: 1.5px solid var(--text);
 }
 .three .fold h3 {
-  font-size: 24px;
+  font-size: var(--h4);
 }
 .three .fold-body {
   padding-top: 8px;
@@ -765,14 +776,14 @@ section[id] {
   flex-wrap: wrap;
   gap: 20px 72px;
   align-items: center;
-  padding: 32px 0;
+  padding: 28px 0;
   border: solid var(--text);
   border-width: 1.5px 0;
 }
 .callout blockquote {
   flex: 0 1 380px;
-  font-size: 50px;
-  line-height: 1;
+  font-size: var(--h2);
+  line-height: 1.12;
 }
 .callout p {
   flex: 1 1 440px;
@@ -791,8 +802,8 @@ section[id] {
   gap: 12px;
 }
 .change h3 {
-  font-size: 34px;
-  line-height: 1.05;
+  font-size: var(--h3);
+  line-height: 1.16;
 }
 .steps {
   flex: 1 1 600px;
@@ -827,8 +838,11 @@ section[id] {
   color: var(--gold);
 }
 
+.nowrap {
+  white-space: nowrap;
+}
 .home .system h2 {
-  font-size: 50px;
+  font-size: var(--h2);
 }
 /* Tessera's own button and badge styles, in this site's colours */
 .tessera {
@@ -919,12 +933,12 @@ section[id] {
 }
 
 .home > .contact {
-  gap: 44px;
+  gap: var(--gap-head);
 }
 .postcard {
   display: flex;
   gap: 40px;
-  min-height: 420px;
+  min-height: 380px;
   padding: 48px;
   transform: rotate(-0.8deg);
 }
@@ -942,7 +956,7 @@ section[id] {
   gap: 6px;
 }
 .postcard blockquote {
-  font-size: 24px;
+  font-size: 21px;
   line-height: 1.15;
 }
 .address {
@@ -968,7 +982,7 @@ section[id] {
 .address li {
   padding: 8px 0;
   border-bottom: 1.5px solid var(--ink);
-  font-size: 24px;
+  font-size: 21px;
 }
 .address a {
   color: inherit;
@@ -987,32 +1001,32 @@ section[id] {
 .case {
   display: flex;
   flex-direction: column;
-  gap: 104px;
+  gap: var(--gap-section);
   padding: 44px 0 64px;
 }
 .case > section:not(.paper) {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: var(--gap-head);
 }
 .case h1 {
-  font-size: clamp(38px, 4.4vw, 56px);
-  line-height: 1.03;
-}
-.case h2 {
-  font-size: 46px;
-  line-height: 1.04;
-}
-.case h2.h-mid {
-  font-size: 38px;
-}
-.case h2.h-small {
-  font-size: 34px;
+  font-size: var(--h1);
   line-height: 1.08;
 }
+.case h2 {
+  font-size: var(--h2);
+  line-height: 1.12;
+}
+.case h2.h-mid {
+  font-size: var(--h3);
+}
+.case h2.h-small {
+  font-size: var(--h3);
+  line-height: 1.16;
+}
 .case h3 {
-  font-size: 27px;
-  line-height: 1.1;
+  font-size: var(--h4);
+  line-height: 1.2;
 }
 .case > .case-hero {
   gap: 56px;
@@ -1071,7 +1085,7 @@ section[id] {
   border-top: 1.5px solid var(--text-soft);
 }
 .stats .serif {
-  font-size: 38px;
+  font-size: 30px;
   line-height: 1.05;
 }
 .releases > * {
@@ -1109,7 +1123,7 @@ section[id] {
   border-top: 1.5px solid var(--ink);
 }
 .brief h3 {
-  font-size: 25px;
+  font-size: var(--h4);
 }
 .flow {
   display: grid;
@@ -1132,11 +1146,11 @@ section[id] {
   display: flex;
   flex-wrap: wrap;
   gap: 24px 56px;
-  padding: 36px 0;
+  padding: 32px 0;
   border-top: 1px solid var(--rule);
 }
 .row h3 {
-  font-size: 30px;
+  font-size: var(--h4);
 }
 .row-title {
   flex: 1 1 300px;
@@ -1252,7 +1266,7 @@ section[id] {
   display: flex;
   gap: 32px 72px;
   align-items: center;
-  margin-top: 40px;
+  margin-top: 0;
   padding: 44px 48px;
 }
 .next .stack {
@@ -1262,7 +1276,7 @@ section[id] {
 
 /* Team page */
 .case > .counts {
-  margin-top: -40px;
+  margin-top: -56px;
 }
 .tools {
   padding: 12px 48px;
@@ -1274,8 +1288,8 @@ section[id] {
   border: 0;
 }
 .tools h3 {
-  font-size: 32px;
-  line-height: 1.08;
+  font-size: var(--h3);
+  line-height: 1.16;
 }
 .score {
   align-self: flex-start;
@@ -1295,7 +1309,7 @@ section[id] {
 }
 .score-total .serif {
   color: var(--ink);
-  font-size: 64px;
+  font-size: 48px;
   line-height: 1.1;
 }
 .score dl {
@@ -1417,8 +1431,8 @@ section[id] {
   flex: 1 1 440px;
 }
 .lost h1 {
-  font-size: clamp(40px, 6vw, 72px);
-  line-height: 1;
+  font-size: var(--h1);
+  line-height: 1.08;
 }
 
 /* ---------- Smaller screens ---------- */
@@ -1469,6 +1483,15 @@ section[id] {
 }
 
 @media (max-width: 720px) {
+  :root {
+    --h1: 34px;
+    --h2: 28px;
+    --h3: 24px;
+    --h4: 20px;
+    --gap-section: 80px;
+    --gap-part: 72px;
+    --gap-head: 24px;
+  }
   .compare img {
     aspect-ratio: 4 / 3;
   }
@@ -1487,17 +1510,11 @@ section[id] {
   }
 
   .home {
-    gap: 50px;
+    gap: var(--gap-section);
     padding: 20px 0 12px;
   }
   .home > section {
-    gap: 34px;
-  }
-  .home h2 {
-    font-size: 43px;
-  }
-  .home .system h2 {
-    font-size: 38px;
+    gap: var(--gap-head);
   }
   .split {
     gap: 32px;
@@ -1513,8 +1530,8 @@ section[id] {
     flex-basis: 100%;
   }
   .hero h1 {
-    font-size: 39px;
-    line-height: 1.02;
+    font-size: var(--h1);
+    line-height: 1.08;
   }
   .hero .btns {
     display: grid;
@@ -1527,11 +1544,8 @@ section[id] {
   }
 
   .home > .results {
-    gap: 24px;
+    gap: var(--gap-head);
     margin-top: 0;
-  }
-  .home .results h2 {
-    font-size: 32px;
   }
   .results-list {
     grid-template-columns: 1fr;
@@ -1543,18 +1557,12 @@ section[id] {
     gap: 18px;
     align-items: center;
   }
-  .result h3 {
-    font-size: 25px;
-  }
   .result :is(p, .link) {
     display: none;
   }
 
   .home > .work {
-    gap: 80px;
-  }
-  .work > h2 {
-    margin-bottom: -4px;
+    gap: var(--gap-part);
   }
   .card {
     gap: 20px;
@@ -1568,8 +1576,8 @@ section[id] {
     gap: 14px;
   }
   .card-head h3 {
-    font-size: 32px;
-    line-height: 1.05;
+    font-size: var(--h3);
+    line-height: 1.16;
   }
   .card-head p {
     font-size: 16px;
@@ -1634,7 +1642,7 @@ section[id] {
     width: 100%;
   }
   .figures dd {
-    font-size: 34px;
+    font-size: 27px;
   }
   .folds,
   .folds.three {
@@ -1651,9 +1659,6 @@ section[id] {
   .js .fold:last-child {
     border-bottom: 1px solid #6b665b;
   }
-  .js .fold h3 {
-    font-size: 21px;
-  }
   .js .fold-body,
   .js .three .fold-body {
     padding: 4px 0 28px;
@@ -1664,9 +1669,6 @@ section[id] {
   .callout {
     padding: 0;
     border: 0;
-  }
-  .callout blockquote {
-    font-size: 38px;
   }
   .callout p {
     flex-basis: 100%;
@@ -1686,9 +1688,6 @@ section[id] {
   }
   .counts .ring::after {
     inset: 3px;
-  }
-  .change h3 {
-    font-size: 36px;
   }
   .change .stack,
   .steps {
@@ -1734,17 +1733,8 @@ section[id] {
   }
 
   .case {
-    gap: 80px;
+    gap: var(--gap-section);
     padding-top: 28px;
-  }
-  .case h2 {
-    font-size: 40px;
-  }
-  .case h2.h-mid {
-    font-size: 34px;
-  }
-  .case h2.h-small {
-    font-size: 30px;
   }
   .case-hero-row > .stack {
     flex-basis: 100%;
